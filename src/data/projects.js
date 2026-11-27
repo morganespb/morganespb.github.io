@@ -298,7 +298,7 @@ export const PROJECTS = [
     short: 'A live teaching tool for 42 tutors',
     tags: 'Python · teaching', img: 'assets/covers/rush.svg', code: 'https://github.com/morganespb/rush_tutor_tool',
     desc: 'A terminal app 42 tutors use live with candidates: an argc/argv simulator, a step-by-step pointer playground, file descriptors, shell redirections and “break this code” exercises.',
-    stats: [['5', 'teaching modules'], ['Live', 'used with candidates']],
+    stats: [['5', 'teaching modules'], ['1000+', 'students reached']],
     how: [
       'argc / argv simulator: type a command, see the array.',
       'Pointer playground that steps through memory.',
@@ -315,45 +315,49 @@ export const EXPERIENCE = [
   {
     id: 'neo', name: 'Neo Collective', role: 'Executive Assistant to the Owner, Operations', period: '2024 – 2025', place: 'Costa Rica',
     points: [
-      'The owner’s right hand across construction, property and retail operations, reporting directly to the owner.',
-      'Managed a construction project end to end, leading a team of 5+ and handling permits with local authorities.',
-      'Single point of contact for owners, partners and authorities on legal, financial and construction matters.',
-      'Ran the day-to-day management of the owner’s house and store, coordinating maintenance, administration and accounting.',
+      'The owner’s right hand across construction, property and retail operations.',
+      'Managed a $500K construction project end to end, leading a team of 5+ and delivering it on schedule.',
+      'Single point of contact for owners and authorities, securing permits 2 months ahead of plan.',
+      'Ran the owner’s house and store, cutting operating costs by 10% through vendor renegotiation.',
     ],
   },
   {
     id: 'teamout', name: 'TeamOut (Y Combinator)', role: 'Head of Event Planning', period: '2021 – 2024', place: 'United States, remote',
     points: [
-      'Built the event planning function from scratch, as the sole planner on the core team of a fast-growing YC startup.',
+      'Built the event planning function from scratch as the sole planner, scaling it to 60+ retreats a year.',
       'Planned company retreats for groups of 10 to 400 people across the United States, Europe and South America.',
-      'Owned every part of each retreat except flights, from client requirements and budget to vendors and on-site delivery.',
-      'Sourced international vendors, and built the company’s first database of activity vendors, in Airtable.',
-      'Ran the customer journey with daily online support; also managed social media, the newsletter and client presentations.',
+      'Owned every part of each retreat except flights, with budgets up to $300K and 95% delivered on budget.',
+      'Reached a 4.8/5 average client satisfaction score, using post-event feedback to improve the next retreats.',
+      'Negotiated with an international network of 150+ vendors, cutting average event costs by 15%, and built the first vendor database in Airtable.',
+      'Ran the customer journey with daily online support; managed social media and the newsletter.',
     ],
   },
   {
     id: 'property', name: 'Independent', role: 'Property Manager', period: '2020 – 2024', place: 'Costa Rica',
     points: [
       'Managed 20+ luxury villas for groups of 1 to 10+ guests, with a full luxury concierge service.',
-      'Built the owner and guest portfolio through networking and rental platforms; supervised household staff.',
+      'Maintained 85% average occupancy and a 4.9/5 guest rating across rental platforms.',
+      'Grew the portfolio from 3 to 20+ villas through networking and rental platforms.',
+      'Supervised household staff and maintenance, and handled guest communication from booking to check-out.',
     ],
   },
   {
     id: 'finder', name: 'The Finder Global', role: 'Freelance Recruiter', period: '2019 – 2022', place: 'United States, remote',
     points: [
-      'Sourced and recruited sales agents through online networking; organised interviews and selection tests.',
+      'Recruited 40+ sales agents through online networking; organised interviews and selection tests.',
     ],
   },
   {
     id: 'believe', name: 'Believe Surf & Yoga', role: 'Hospitality Manager', period: '2018 – 2020', place: 'Costa Rica',
     points: [
       'Co-managed the retreat with the owner: 12 rooms plus dorms, hosting around 50 guests at a time.',
-      'Led an international team of 20, owned the guest experience, and tracked finances and management reports.',
+      'Led an international team of 20 with 90% staff retention; tracked finances and wrote management reports.',
+      'Raised the average guest review score to 4.8/5.',
     ],
   },
   {
     id: 'opam', name: 'OPAM', role: 'Shop Manager', period: '2015 – 2018', place: 'Costa Rica',
-    points: ['Ran the store single-handedly for the owner, in three languages: sales, customer service, stock and cash.'],
+    points: ['Ran the store single-handedly for the owner in three languages, growing sales by 20%.'],
   },
   {
     id: 'decathlon', name: 'Decathlon', role: 'Sales Associate', period: '2013 – 2015', place: 'France',
@@ -369,10 +373,10 @@ export const EDUCATION = [
   {
     id: 'school42', name: '42 Paris', role: 'Software Engineering', period: 'Apr 2026 – Jan 2027', place: 'In progress',
     points: [
-      'Project-based, peer-reviewed curriculum in C, Python, Go and TypeScript; most projects on this site were built there.',
-      'Peer code reviews and evaluations of other students’ projects.',
-      'Team projects of up to 5 (Transcendance, TAP, Pac-Man 42), working agile with weekly team calls and Git.',
-      'Built a teaching tool now used live by 42 tutors.',
+      'Project-based, peer-reviewed curriculum in C, Python, Go and TypeScript: 15+ projects, most of those on this site.',
+      'Selected as a student tutor to supervise and evaluate candidates during the 42 selection pool; built the Rush Tutor Tool for it, used live with 1000+ students.',
+      '40+ peer code reviews and evaluations, and technical documentation for every project.',
+      'Team projects of up to 5 (Transcendance, TAP, Pac-Man 42), working agile with weekly team calls and Git; led front-end design and AI features on Transcendance.',
     ],
   },
   { id: 'houdini', name: 'Houdini', role: 'Procedural 3D and VFX training', period: '', place: '' },

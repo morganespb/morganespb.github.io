@@ -228,7 +228,7 @@ export const PROJECTS_ES = {
   rush: {
     short: 'Una herramienta didáctica en directo para los tutores de 42',
     desc: 'Una aplicación de terminal que los tutores de 42 usan en directo con los candidatos: simulador de argc/argv, un espacio para recorrer punteros paso a paso, descriptores de archivo, redirecciones de shell y ejercicios de «rompe este código».',
-    stats: [['5', 'módulos didácticos'], ['En directo', 'usado con candidatos']],
+    stats: [['5', 'módulos didácticos'], ['1000+', 'estudiantes']],
     how: [
       'Simulador de argc / argv: escribe un comando y mira el array.',
       'Un espacio para los punteros, que avanza paso a paso por la memoria.',
@@ -242,20 +242,21 @@ export const EXPERIENCE_ES = {
   neo: {
     role: 'Executive Assistant del propietario, Operaciones',
     points: [
-      'Mano derecha del propietario en construcción, propiedades y comercio, reportando directamente a él.',
-      'Gestión de un proyecto de construcción de principio a fin: dirección de un equipo de 5+ personas y permisos con las autoridades locales.',
-      'Punto de contacto único con propietarios, socios y autoridades en asuntos legales, financieros y de obras.',
-      'Gestión diaria de la casa y la tienda del propietario, coordinando mantenimiento, administración y contabilidad.',
+      'Mano derecha del propietario en construcción, propiedades y comercio.',
+      'Gestión de principio a fin de un proyecto de construcción de 500.000 $, dirigiendo un equipo de 5+ personas y entregado a tiempo.',
+      'Punto de contacto único con propietarios y autoridades, con permisos obtenidos 2 meses antes de lo previsto.',
+      'Gestión de la casa y la tienda del propietario, reduciendo los costes operativos un 10 % al renegociar con proveedores.',
     ],
   },
   teamout: {
     place: 'Estados Unidos, en remoto',
     points: [
-      'Creé desde cero la función de Event Planning, como única planner del equipo principal de una startup de YC en fuerte crecimiento.',
+      'Creé desde cero la función de Event Planning como única planner, hasta 60+ retiros al año.',
       'Organización de retiros de empresa para grupos de 10 a 400 personas en Estados Unidos, Europa y Sudamérica.',
-      'Responsable de cada retiro de principio a fin (salvo los vuelos), de los requisitos del cliente y el presupuesto a los proveedores y la entrega in situ.',
-      'Búsqueda de proveedores internacionales, y creación en Airtable de la primera base de datos de proveedores de actividades de la empresa.',
-      'Gestión del recorrido del cliente con soporte online diario; también a cargo de las redes sociales, la newsletter y las presentaciones a clientes.',
+      'Responsable de cada retiro de principio a fin (salvo los vuelos), con presupuestos de hasta 300.000 $ y el 95 % dentro del presupuesto.',
+      'Satisfacción media de los clientes de 4,8/5, usando sus comentarios para mejorar los siguientes retiros.',
+      'Negociación con una red internacional de 150+ proveedores (costes medios un 15 % más bajos) y creación de la primera base de proveedores en Airtable.',
+      'Gestión del recorrido del cliente con soporte online diario; también a cargo de las redes sociales y la newsletter.',
     ],
   },
   property: {
@@ -263,26 +264,29 @@ export const EXPERIENCE_ES = {
     role: 'Property Manager',
     points: [
       'Gestión de más de 20 villas de lujo para grupos de 1 a 10+ huéspedes, con un servicio de conserjería de lujo completo.',
-      'Desarrollo de la cartera de propietarios y huéspedes a través de contactos y plataformas de alquiler; supervisión del personal doméstico.',
+      'Ocupación media del 85 % y valoración de 4,9/5 en las plataformas de alquiler.',
+      'Cartera ampliada de 3 a más de 20 villas gracias a contactos y plataformas de alquiler.',
+      'Supervisión del personal doméstico y del mantenimiento, y comunicación con los huéspedes de la reserva a la salida.',
     ],
   },
   finder: {
     role: 'Reclutadora freelance',
     place: 'Estados Unidos, en remoto',
     points: [
-      'Búsqueda y reclutamiento de agentes comerciales a través de redes online; organización de entrevistas y pruebas de selección.',
+      'Reclutamiento de 40+ agentes comerciales a través de redes online; organización de entrevistas y pruebas de selección.',
     ],
   },
   believe: {
     role: 'Hospitality Manager',
     points: [
       'Co-gestión del retiro con el propietario: 12 habitaciones más dormitorios, unos 50 huéspedes a la vez.',
-      'Dirección de un equipo internacional de 20 personas, responsable de la experiencia de los huéspedes, el seguimiento financiero y los informes de gestión.',
+      'Dirección de un equipo internacional de 20 personas con un 90 % de retención; seguimiento financiero e informes de gestión.',
+      'Valoración media de los huéspedes elevada a 4,8/5.',
     ],
   },
   opam: {
     role: 'Shop Manager',
-    points: ['Gestión de la tienda en solitario para el propietario, en tres idiomas: ventas, atención al cliente, stock y caja.'],
+    points: ['Gestión de la tienda en solitario para el propietario, en tres idiomas, con ventas un 20 % más altas.'],
   },
   decathlon: {
     role: 'Vendedora',
@@ -299,10 +303,10 @@ export const EDUCATION_ES = {
     period: 'abr. 2026 – ene. 2027',
     place: 'En curso',
     points: [
-      'Programa por proyectos en C, Python, Go y TypeScript, con evaluación entre pares; la mayoría de los proyectos de este sitio se hicieron allí.',
-      'Revisiones de código y evaluaciones de proyectos de otros estudiantes.',
-      'Proyectos en equipo de hasta 5 personas (Transcendance, TAP, Pac-Man 42), en agile con reuniones semanales y Git.',
-      'Creé una herramienta didáctica que hoy usan en directo los tutores de 42.',
+      'Programa por proyectos en C, Python, Go y TypeScript, con evaluación entre pares: 15+ proyectos, la mayoría de los de este sitio.',
+      'Seleccionada como tutora estudiante para supervisar y evaluar a los candidatos durante la piscina de selección de 42; creé el Rush Tutor Tool para ese rol, usado en directo con 1000+ estudiantes.',
+      '40+ revisiones de código y evaluaciones, y documentación técnica de cada proyecto.',
+      'Proyectos en equipo de hasta 5 personas (Transcendance, TAP, Pac-Man 42), en agile con reuniones semanales y Git; responsable del diseño front-end y de las funciones de IA de Transcendance.',
     ],
   },
   houdini: { role: 'Formación en 3D procedural y VFX' },

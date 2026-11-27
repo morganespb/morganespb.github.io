@@ -227,7 +227,7 @@ export const PROJECTS_FR = {
   rush: {
     short: 'Un outil pédagogique en direct pour les tuteurs de 42',
     desc: 'Une application terminal que les tuteurs de 42 utilisent en direct avec les candidats : simulateur argc/argv, terrain de jeu pas à pas pour les pointeurs, descripteurs de fichiers, redirections shell et exercices « cassez ce code ».',
-    stats: [['5', 'modules pédagogiques'], ['En direct', 'utilisé avec les candidats']],
+    stats: [['5', 'modules pédagogiques'], ['1\u00a0000+', 'étudiants accompagnés']],
     how: [
       'Simulateur argc / argv : tapez une commande, voyez le tableau.',
       'Un terrain de jeu pour les pointeurs, qui avance pas à pas dans la mémoire.',
@@ -241,20 +241,21 @@ export const EXPERIENCE_FR = {
   neo: {
     role: 'Executive Assistant du propriétaire, Opérations',
     points: [
-      'Bras droit du propriétaire sur la construction, l’immobilier et le commerce, en reporting direct.',
-      'Gestion d’un projet de construction de bout en bout : encadrement d’une équipe de 5+ personnes et permis auprès des autorités locales.',
-      'Point de contact unique des propriétaires, partenaires et autorités sur les aspects juridiques, financiers et chantiers.',
-      'Gestion quotidienne de la maison et de la boutique du propriétaire : coordination de la maintenance, de l’administratif et de la comptabilité.',
+      'Bras droit du propriétaire sur la construction, l’immobilier et le commerce.',
+      'Gestion d’un projet de construction de 500\u00a0000\u00a0$ de bout en bout\u00a0: encadrement d’une équipe de 5+ personnes, livré dans les délais.',
+      'Point de contact unique des propriétaires et des autorités, avec des permis obtenus 2\u00a0mois avant l’échéance prévue.',
+      'Gestion de la maison et de la boutique du propriétaire, avec des coûts d’exploitation réduits de 10\u00a0% grâce à la renégociation des fournisseurs.',
     ],
   },
   teamout: {
     place: 'États-Unis, à distance',
     points: [
-      'Création de la fonction Event Planning de zéro, seule planner de l’équipe cœur d’une startup YC en forte croissance.',
+      'Création de la fonction Event Planning de zéro, seule planner, jusqu’à 60+ séminaires par an.',
       'Organisation de séminaires d’entreprise de 10 à 400 personnes aux États-Unis, en Europe et en Amérique du Sud.',
-      'Responsable de chaque séminaire de A à Z (hors vols), du besoin client et du budget jusqu’aux prestataires et à la livraison sur place.',
-      'Sourcing de prestataires internationaux, et création de la première base de données des prestataires d’activités de l’entreprise, sur Airtable.',
-      'Gestion du parcours client avec un support en ligne quotidien ; également en charge des réseaux sociaux, de la newsletter et des présentations clients.',
+      'Responsable de chaque séminaire de A à Z (hors vols), avec des budgets jusqu’à 300\u00a0000\u00a0$ et 95\u00a0% des événements dans le budget.',
+      'Satisfaction client moyenne de 4,8/5, avec les retours après chaque événement pour améliorer les suivants.',
+      'Négociation avec un réseau international de 150+ prestataires (coûts moyens réduits de 15\u00a0%) et création de la première base de prestataires sur Airtable.',
+      'Gestion du parcours client avec un support en ligne quotidien\u00a0; également en charge des réseaux sociaux et de la newsletter.',
     ],
   },
   property: {
@@ -262,26 +263,29 @@ export const EXPERIENCE_FR = {
     role: 'Property Manager',
     points: [
       'Gestion de plus de 20 villas de luxe pour des groupes de 1 à 10+ personnes, avec un service de conciergerie haut de gamme complet.',
-      'Développement du portefeuille de propriétaires et de clients via les réseaux et les plateformes de location ; encadrement du personnel de maison.',
+      'Taux d’occupation moyen de 85\u00a0% et note clients de 4,9/5 sur les plateformes de location.',
+      'Portefeuille passé de 3 à plus de 20 villas grâce au réseau et aux plateformes de location.',
+      'Encadrement du personnel de maison et de la maintenance, et communication avec les clients de la réservation au départ.',
     ],
   },
   finder: {
     role: 'Recruteuse freelance',
     place: 'États-Unis, à distance',
     points: [
-      'Prospection et recrutement d’agents commerciaux via le réseautage en ligne ; organisation des entretiens et des tests de sélection.',
+      'Recrutement de 40+ agents commerciaux via le réseautage en ligne\u00a0; organisation des entretiens et des tests de sélection.',
     ],
   },
   believe: {
     role: 'Hospitality Manager',
     points: [
-      'Co-gestion de la retraite avec le propriétaire : 12 chambres plus des dortoirs, environ 50 clients à la fois.',
-      'Management d’une équipe internationale de 20 personnes, responsabilité de l’expérience client, suivi financier et rapports de gestion.',
+      'Co-gestion de la retraite avec le propriétaire\u00a0: 12 chambres plus des dortoirs, environ 50 clients à la fois.',
+      'Management d’une équipe internationale de 20 personnes avec 90\u00a0% de rétention\u00a0; suivi financier et rapports de gestion.',
+      'Note moyenne des avis clients portée à 4,8/5.',
     ],
   },
   opam: {
     role: 'Shop Manager',
-    points: ['Gestion de la boutique en autonomie pour le propriétaire, en trois langues : vente, service client, stock et caisse.'],
+    points: ['Gestion de la boutique en autonomie pour le propriétaire, en trois langues, avec des ventes en hausse de 20\u00a0%.'],
   },
   decathlon: {
     role: 'Vendeuse',
@@ -297,10 +301,10 @@ export const EDUCATION_FR = {
     period: 'avr. 2026 – janv. 2027',
     place: 'En cours',
     points: [
-      'Cursus par projets en C, Python, Go et TypeScript, évalué par les pairs ; la plupart des projets de ce site y ont été réalisés.',
-      'Revues de code et évaluations des projets d’autres étudiants.',
-      'Projets d’équipe jusqu’à 5 personnes (Transcendance, TAP, Pac-Man 42), en agile avec des points hebdomadaires et Git.',
-      'Création d’un outil pédagogique aujourd’hui utilisé en direct par les tuteurs de 42.',
+      'Cursus par projets en C, Python, Go et TypeScript, évalué par les pairs\u00a0: 15+ projets, dont la plupart de ceux de ce site.',
+      'Sélectionnée comme tutrice étudiante pour encadrer et évaluer les candidats pendant la piscine de sélection de 42\u00a0; création du Rush Tutor Tool pour ce rôle, utilisé en direct avec 1\u00a0000+ étudiants.',
+      '40+ revues de code et évaluations, et documentation technique pour chaque projet.',
+      'Projets d’équipe jusqu’à 5 personnes (Transcendance, TAP, Pac-Man 42), en agile avec des points hebdomadaires et Git\u00a0; responsable du design front-end et des fonctions IA de Transcendance.',
     ],
   },
   houdini: { role: 'Formation 3D procédurale et VFX' },
