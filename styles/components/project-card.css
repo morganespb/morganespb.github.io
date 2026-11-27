@@ -1,0 +1,93 @@
+/* A project in the work grid: media on top, name + categories, one-liner. */
+.card {
+  /* Staggered fade-in each time the grid is (re)rendered; --i is set in project-card.js. */
+  animation: card-in var(--duration) var(--ease-out) both;
+  animation-delay: calc(min(var(--i, 0), 8) * 60ms);
+}
+
+.card { display: flex; } /* lets the button fill the row's height, so tags line up across cards */
+.card__button {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto; /* media · name · description (stretches) · tags */
+  gap: 0.875rem;
+  width: 100%;
+  text-align: left;
+}
+
+.card__meta {
+  display: grid;
+  grid-template-columns: 2.25rem 1fr;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding-top: 0.875rem;
+  border-top: 1px solid var(--color-line);
+}
+.card__index { font-size: var(--text-xs); color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.card__name  { font-size: var(--text-lg); font-weight: 500; letter-spacing: -0.02em; }
+.card__short { padding-left: 2.75rem; color: var(--color-ink-soft); font-size: var(--text-sm); }
+.card .tags { padding-left: 2.75rem; }
+
+/* Small outlined labels: origin (42 Paris / Personal), Team, AI-assisted / Written by hand. */
+.tags { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.tag {
+  display: inline-flex;
+  align-items: center;
+  height: 1.375rem;
+  padding: 0 0.55rem;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  font-size: 0.6875rem;
+  color: var(--color-ink-soft);
+  white-space: nowrap;
+}
+.tag--ai { border-color: var(--color-ink); color: var(--color-ink); }
+
+/* --- Media: a screenshot, or the project name set in large type --- */
+.media {
+  display: block; /* it is a <span>: aspect-ratio needs a block box */
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--color-placeholder);
+}
+.media--wide { aspect-ratio: 16 / 10; background: #0f0f0f; }
+.media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s var(--ease-out);
+}
+
+.media--type {
+  container-type: inline-size; /* lets .media__word size itself from the tile width (cqi) */
+  display: grid;
+  place-items: center;
+  padding: 8%;
+}
+.media__word {
+  /* Shrink long names so the longest word fits on one line.
+     --chars (the longest word's length) is set in project-media.js. */
+  font-size: min(4.5rem, 15cqi, 150cqi / var(--chars, 8));
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: var(--tracking-hero);
+  text-align: center;
+  color: var(--color-ink);
+  transition: transform 0.9s var(--ease-out);
+}
+.media__kind {
+  position: absolute;
+  left: 1rem;
+  bottom: 0.875rem;
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+}
+
+.card__button:hover .media img,
+.card__button:hover .media__word { transform: scale(1.04); }
+.card__button:hover .card__name { text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+
+@keyframes card-in {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: none; }
+}

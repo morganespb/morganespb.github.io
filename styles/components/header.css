@@ -1,0 +1,60 @@
+/* Fixed top bar: name · status · local time · menu button. */
+.site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 10;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  height: var(--header-height);
+  padding: 0 var(--gutter);
+  font-size: var(--text-sm);
+  background: color-mix(in srgb, var(--color-bg) 82%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.site-header__brand { font-weight: 600; letter-spacing: -0.02em; }
+.site-header__place time { margin-left: 0.35em; font-variant-numeric: tabular-nums; }
+
+.site-header__end {
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 2.5vw, 2rem);
+}
+
+/* EN / FR: the current language in ink, the other one grey. */
+.lang-switch { display: flex; align-items: center; gap: 0.35em; color: var(--color-muted); }
+.lang-switch a { transition: color 0.2s; }
+.lang-switch a:hover,
+.lang-switch a[aria-current] { color: var(--color-ink); }
+.lang-switch a[aria-current] { font-weight: 500; }
+
+.menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+}
+
+/* Two short lines, the lower one shorter, like the template's hamburger. */
+.menu-toggle__icon {
+  display: grid;
+  gap: 4px;
+  width: 16px;
+}
+.menu-toggle__icon::before,
+.menu-toggle__icon::after {
+  content: "";
+  height: 1.5px;
+  background: currentColor;
+  transition: width 0.3s var(--ease-out);
+}
+.menu-toggle__icon::after { width: 60%; justify-self: end; }
+.menu-toggle:hover .menu-toggle__icon::after { width: 100%; }
+
+@media (max-width: 720px) {
+  .site-header { grid-template-columns: 1fr auto; }
+  .site-header__status,
+  .site-header__place { display: none; }
+}

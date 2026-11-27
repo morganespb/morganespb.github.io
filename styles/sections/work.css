@@ -1,0 +1,74 @@
+/* Jump links to each group (chips). */
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.filters .chip { display: inline-flex; align-items: center; }
+.chip--strong { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-bg); }
+.chip--strong:hover { background: var(--color-ink-soft); }
+
+/* --- Featured project: a wide picture and the case, side by side --- */
+.featured {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center;
+  margin-bottom: clamp(4rem, 8vw, 7rem);
+  scroll-margin-top: calc(var(--header-height) + 1.5rem);
+}
+.featured__media { display: block; width: 100%; overflow: hidden; background: #0f0f0f; }
+.featured__media img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; transition: transform 0.9s var(--ease-out); }
+.featured__media:hover img { transform: scale(1.03); }
+
+.featured__body { display: grid; gap: 1rem; justify-items: start; }
+.featured__eyebrow { display: inline-flex; align-items: center; gap: 0.5em; font-size: var(--text-xs); }
+.featured__title { font-size: var(--text-xl); font-weight: 500; line-height: 1; letter-spacing: var(--tracking-tight); }
+.featured__lead { font-size: var(--text-lg); line-height: 1.3; letter-spacing: -0.02em; }
+.featured__role { font-size: var(--text-sm); font-weight: 500; }
+.featured__desc { font-size: var(--text-sm); color: var(--color-ink-soft); max-width: 52ch; }
+.featured__stack { font-size: var(--text-xs); }
+.featured__stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 100%;
+  border-block: 1px solid var(--color-line);
+}
+.featured__stats div { padding: 0.75rem 0.75rem 0.75rem 0; }
+.featured__stats div + div { padding-left: 0.75rem; border-left: 1px solid var(--color-line); }
+.featured__stats dt { font-size: 1.375rem; font-weight: 500; letter-spacing: var(--tracking-tight); }
+.featured__stats dd { margin: 0; font-size: var(--text-xs); color: var(--color-muted); }
+.featured .button { margin-top: 0.5rem; }
+
+@media (max-width: 900px) {
+  .featured { grid-template-columns: 1fr; }
+}
+
+/* One block per group: Algorithms, Systems, Graphics, Other school projects, Personal projects. */
+.work-groups { display: grid; gap: clamp(4rem, 8vw, 7rem); }
+
+.work-group { scroll-margin-top: calc(var(--header-height) + 1.5rem); }
+.work-group__head {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, auto) 1fr;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  margin-bottom: 1.75rem;
+}
+.work-group__index { font-size: var(--text-xs); color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.work-group__title {
+  font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2.25rem);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: var(--tracking-tight);
+}
+.work-group__title sup { font-size: 0.4em; letter-spacing: 0; vertical-align: top; margin-left: 0.2em; }
+.work-group__intro { justify-self: end; font-size: var(--text-sm); text-align: right; }
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: clamp(2rem, 4vw, 3rem) clamp(1rem, 2vw, 1.5rem);
+}
+
+@media (max-width: 720px) {
+  .work-group { scroll-margin-top: calc(var(--header-height) + 1.5rem); }
+.work-group__head { grid-template-columns: 2.25rem 1fr; }
+  .work-group__intro { grid-column: 2; justify-self: start; text-align: left; }
+}

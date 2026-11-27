@@ -1,0 +1,65 @@
+/* Menu: a light panel from the right, split into three equal bands (links · contact · status),
+   over the dimmed, blurred page, like the reference. */
+.menu {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+/* See-through: the page stays readable behind, dimmed and only slightly blurred. */
+.menu::backdrop {
+  background: var(--color-overlay);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+.menu__panel {
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr;
+  width: min(560px, 100%);
+  height: 100%;
+  margin-left: auto;
+  background: var(--color-surface);
+  font-size: var(--text-sm);
+  overflow-y: auto;
+}
+.menu[open] .menu__panel { animation: slide-in var(--duration) var(--ease-out); }
+
+.menu__band {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.25rem var(--gutter);
+}
+.menu__band + .menu__band { border-top: 1px solid var(--color-line); }
+.menu__band--center { justify-content: flex-end; }
+.menu__band--foot { flex-direction: row; justify-content: space-between; align-items: flex-end; font-size: var(--text-xs); }
+
+.menu__row { display: flex; justify-content: space-between; align-items: center; }
+
+.menu__links {
+  display: grid;
+  gap: 0.15rem;
+  font-size: var(--text-lg);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+.menu__links a { display: inline-block; transition: transform 0.3s var(--ease-out), color 0.3s; }
+.menu__links a:hover { transform: translateX(0.25em); color: var(--color-muted); }
+
+.menu__block { display: grid; gap: 0.35rem; }
+.menu__block a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+
+/* Row of small icon links (GitHub, LinkedIn). */
+.socials { display: flex; gap: 0.875rem; }
+.socials a { display: grid; place-items: center; transition: color 0.2s; }
+.socials a:hover { color: var(--color-muted); }
+
+@keyframes slide-in {
+  from { transform: translateX(100%); }
+  to   { transform: none; }
+}

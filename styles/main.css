@@ -1,0 +1,26 @@
+/*
+ * Entry stylesheet: imports every partial in cascade order.
+ *   base/        design tokens, reset, typography, layout primitives
+ *   components/  reusable pieces (buttons, header, menu, cards, dialog…)
+ *   sections/    one file per page section, in page order
+ */
+@import url("base/tokens.css");
+@import url("base/reset.css");
+@import url("base/typography.css");
+@import url("base/layout.css");
+
+@import url("components/button.css");
+@import url("components/status.css");
+@import url("components/portrait.css");
+@import url("components/header.css");
+@import url("components/menu.css");
+@import url("components/project-card.css");
+@import url("components/project-dialog.css");
+@import url("components/assistant.css");
+
+@import url("sections/hero.css");
+@import url("sections/work.css");
+@import url("sections/about.css");
+@import url("sections/experience.css");
+@import url("sections/contact.css");
+@import url("sections/footer.css");

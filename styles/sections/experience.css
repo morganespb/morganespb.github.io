@@ -1,0 +1,23 @@
+/* One row per job: year · role · company and place. */
+.experience > li { /* direct children only: the bullet points inside are <li> too */
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: 0.5rem 1.5rem;
+  align-items: baseline;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--color-line);
+}
+.experience__period { color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.experience__role { font-size: var(--text-lg); font-weight: 500; letter-spacing: -0.02em; }
+.experience__where { color: var(--color-ink-soft); text-align: right; }
+.experience__points { grid-column: 2 / -1; display: grid; gap: 0.3rem; max-width: 68ch; font-size: var(--text-sm); color: var(--color-ink-soft); }
+.experience__points li { position: relative; padding-left: 1.1rem; }
+.experience__points li::before { content: "—"; position: absolute; left: 0; color: var(--color-muted); }
+.experience__earlier { margin-top: 1.5rem; padding-left: 9rem; max-width: calc(68ch + 9rem); font-size: var(--text-sm); }
+
+@media (max-width: 720px) {
+  .experience > li { grid-template-columns: 1fr; }
+  .experience__points { grid-column: auto; }
+  .experience__earlier { padding-left: 0; }
+  .experience__where { text-align: left; }
+}

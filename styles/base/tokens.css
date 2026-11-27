@@ -1,0 +1,42 @@
+/* Design tokens: change the look of the whole site from here. */
+:root {
+  color-scheme: dark;
+
+  /* Colour: near-black page, off-white ink, greys, one green for "available". */
+  --color-bg: #0b0b0c;
+  --color-surface: #141416;
+  --color-ink: #f2f2f0;
+  --color-ink-soft: #c8c8c5;
+  --color-muted: #8b8b8f;
+  --color-line: rgba(255, 255, 255, 0.12);
+  --color-placeholder: #1a1a1c;
+  --color-tile: linear-gradient(180deg, #e4e4e2 0%, #c9c9c7 100%); /* grey studio backdrop behind the portrait */
+  --color-live: #22b14c;
+  --color-overlay: rgba(0, 0, 0, 0.65);
+
+  /* Type */
+  --font-sans: "Inter Tight", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: clamp(1.125rem, 1rem + 0.6vw, 1.5rem);
+  --text-xl: clamp(2rem, 1.3rem + 2.4vw, 3.5rem);   /* section titles: quiet, like the reference */
+  --text-2xl: clamp(1.75rem, 1.1rem + 3vw, 3.75rem); /* marquee */
+  --text-hero: clamp(3rem, 9vw, 12rem);  /* fallback; src/components/fit-text.js sizes the name to the width */
+  --tracking-tight: -0.035em;
+  --tracking-hero: -0.06em;
+
+  /* Space & shape */
+  --gutter: clamp(16px, 3.2vw, 44px);
+  --section-space: clamp(88px, 12vw, 176px);
+  --header-height: 60px;
+  --radius: 4px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration: 0.6s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --duration: 0s; }
+}

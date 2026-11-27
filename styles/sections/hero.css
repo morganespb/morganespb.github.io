@@ -1,0 +1,134 @@
+/* First screen: the name across the whole width, the portrait set into it, like the reference. */
+.hero {
+  display: flex;
+  flex-direction: column;
+  /* A full screen, but capped so very tall windows don't get a page of empty space. */
+  min-height: clamp(560px, 100svh, 1100px);
+  /* bottom: room for the "Ask me anything" pill, so it never covers the intro */
+  padding: calc(var(--header-height) + 2rem) var(--gutter) calc(2.5rem + 2 * var(--gutter));
+}
+
+.hero__title {
+  min-width: 0;                  /* a flex item otherwise grows to its unwrapped content, and fit-text would measure that */
+  margin-block: auto;            /* centred vertically between the header and the foot */
+  padding-block: 2rem;
+  font-size: var(--text-hero);   /* fallback until fit-text.js sets the exact size */
+  font-weight: 500;
+  line-height: 0.88;
+}
+
+/* The box fit-text.js measures: as wide as its content, never wrapping. */
+.hero__fit {
+  --fit-max: 240;                /* px: don't grow past this on huge screens */
+  /* Tracking is declared HERE, not on the h1: an em letter-spacing is converted to pixels where it's
+     declared and inherited as that fixed value, so on the h1 it wouldn't scale with the fitted size. */
+  letter-spacing: var(--tracking-hero);
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+.hero__line { display: inline-flex; align-items: center; }
+
+/* Each line slides up on load. */
+.hero__line { animation: hero-in 1.1s var(--ease-out) both; }
+.hero__line + .hero__line { animation-delay: 0.12s; }
+
+/* The studio portrait set into the name like a print: a clean 4:5 photo that covers the end of
+   "Morgane" and the start of "Simon", like the reference. Sized in em, so it scales with the name;
+   the negative margins keep the name's width almost unchanged. */
+.hero__portrait {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  width: 2.9em;
+  height: 3.62em;
+  margin-inline: -1.42em -1.26em;
+  margin-block: -0.95em;
+  font-size: 1em;
+  background: var(--color-tile);
+  opacity: 0.6; /* see-through: the name shows through the photo */
+  pointer-events: none;
+  animation: hero-portrait 1.2s 0.3s var(--ease-out) both;
+}
+.hero__portrait img { object-position: center 18%; filter: saturate(0.8); }
+.hero__portrait:not(:has(img)) { background: var(--color-tile); } /* monogram fallback keeps a tile */
+.hero__portrait .portrait__monogram { font-size: 0.22em; letter-spacing: 0; }
+
+.hero__dash { font-weight: 400; }
+
+/* Bottom of the screen: skills on the left, one sentence on the right. */
+.hero__foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.5rem 3rem;
+  font-size: var(--text-xs);
+}
+.hero__skills { display: grid; gap: 0.3rem; }
+.hero__skills li { display: flex; align-items: center; gap: 0.6rem; }
+.hero__intro { max-width: 42ch; text-align: right; color: var(--color-ink-soft); }
+
+/* Three tiny ascending bars before each skill. */
+.bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 9px; }
+.bars i { width: 2px; background: currentColor; }
+.bars i:nth-child(1) { height: 45%; }
+.bars i:nth-child(2) { height: 72%; }
+.bars i:nth-child(3) { height: 100%; }
+
+/* Phones: two lines (Morgane + portrait / Simon-Provo), still fitted to the width. */
+@media (max-width: 720px) {
+  .hero__fit { display: inline-grid; justify-items: start; }
+  /* Phones: she overlaps the end of "Morgane" and the top of "Simon-Provo"; the type shows through. */
+  .hero__portrait { width: 2.5em; height: 3.12em; margin-inline: -0.95em 0; margin-block: -0.9em -1.3em; }
+  .hero__dash { display: none; }
+  .hero__intro { text-align: left; }
+}
+
+@keyframes hero-in {
+  from { opacity: 0; transform: translateY(0.3em); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes hero-portrait {
+  from { clip-path: inset(100% 0 0 0); }
+  to   { clip-path: inset(0 0 0 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero__line, .hero__portrait { animation: none; }
+}
+
+/* --- Marquee: the skills scrolling past, with small image tiles between them (decorative) --- */
+.marquee {
+  overflow: hidden;
+  padding: clamp(1.5rem, 3vw, 2.5rem) 0;
+}
+.marquee__track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  gap: 0.35em;
+  font-size: var(--text-2xl);
+  font-weight: 500;
+  letter-spacing: var(--tracking-tight);
+  white-space: nowrap;
+  animation: marquee 40s linear infinite;
+}
+.marquee__track > * { flex: none; }
+.marquee__track > span:last-child,
+.marquee__track > img:last-child { margin-right: 0.35em; } /* keeps the gap at the loop seam */
+
+.marquee__tile {
+  width: 1.15em;
+  height: 1.4em;
+  object-fit: cover;
+  background: var(--color-placeholder);
+}
+.marquee__tile--portrait { background: var(--color-tile); object-position: center top; }
+
+/* The track holds the list twice, so moving it by half loops seamlessly. */
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee__track { animation: none; }
+}
