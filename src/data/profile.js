@@ -54,7 +54,10 @@ export const SKILLS = [
   { name: 'React',             cat: 'front', aliases: ['react', 'reactjs', 'react.js'] },
   { name: 'Next.js',           cat: 'front', aliases: ['next.js', 'nextjs'] },
   { name: 'Responsive Design', cat: 'front', aliases: ['responsive', 'responsive design', 'mobile first', 'diseno responsive'] },
-  { name: 'UI/UX Design',      cat: 'front', aliases: ['ui', 'ux', 'ui/ux', 'design', 'figma', 'user experience', 'interface', 'interfaces', 'diseno', 'experiencia de usuario', 'interfaz'] },
+  { name: 'UI/UX Design',      cat: 'front', aliases: ['ui', 'ux', 'ui/ux', 'design', 'user experience', 'interface', 'interfaces', 'diseno', 'experiencia de usuario', 'interfaz'] },
+  { name: 'Figma',             cat: 'front', aliases: ['figma'] },
+  { name: 'Paper',             cat: 'front', aliases: ['paper', 'paper.design', 'paper design'] },
+  { name: 'Claude Design',     cat: 'front', aliases: ['claude design'] },
 
   // Back-end
   { name: 'Node.js',              cat: 'back', aliases: ['node', 'node.js', 'nodejs'] },
@@ -93,6 +96,8 @@ export const SKILLS = [
   { name: 'AI agents',          fr: 'Agents IA', es: 'Agentes de IA', cat: 'ai', aliases: ['agent', 'agents', 'ai agent', 'ai agents', 'agentic', 'agente', 'agentes', 'agentes de ia'] },
   { name: 'Prompt engineering', cat: 'ai', aliases: ['prompt', 'prompts', 'prompt engineering', 'prompting'] },
   { name: 'Claude API',         cat: 'ai', aliases: ['claude', 'anthropic', 'claude api'] },
+  { name: 'Claude Code',        cat: 'ai', aliases: ['claude code'] },
+  { name: 'Cursor',             cat: 'ai', aliases: ['cursor', 'cursor ai', 'cursor ide'] },
   { name: 'OpenAI API',         cat: 'ai', aliases: ['openai', 'gpt', 'chatgpt', 'openai api'] },
   { name: 'Gemini',             cat: 'ai', aliases: ['gemini', 'google ai'] },
   { name: 'Computer vision',    fr: 'Vision par ordinateur', es: 'Visión por computadora', cat: 'ai', aliases: ['computer vision', 'vision', 'vision par ordinateur', 'vision por computadora', 'vision artificial'] },
